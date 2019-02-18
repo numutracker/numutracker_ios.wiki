@@ -10,6 +10,7 @@ Version 2.0 has added some features to focus on the to-do list aspect:
 
 I hope in version 2.1 to add the following feature:
 
+* Rating releases in some way (simple like/didn't like probably)
 * Release Recommendations
 
 Other features are under consideration.
