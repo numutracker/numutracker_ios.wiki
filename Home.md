@@ -10,6 +10,6 @@ Version 2.0 was added some features to focus on the to-do list aspect:
 
 I hope in version 2.1 to add the following feature:
 
-• Release Recommendations
+* Release Recommendations
 
 Other features are under consideration.
