@@ -3,7 +3,7 @@ Numu Tracker is meant to be a very focused app. It was created for one specific 
 * Provide notifications when new releases come out by a user's favorite artists.
 * Allow users to keep track of what they've listened to, like a to-do list.
 
-Version 2.0 was added some features to focus on the to-do list aspect:
+Version 2.0 has added some features to focus on the to-do list aspect:
 
 * Allow users to add/remove releases from their to-do list without following/unfollowing the artist.
 * Allow users to reset their account in various ways (remove all artists, all releases, reset listens).
